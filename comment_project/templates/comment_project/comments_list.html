@@ -1,0 +1,6 @@
+{% for comment in comments %}
+    <h1>Продукт: {{ comment.product.name }}</h1>
+    <h2>Автор: {{ comment.author_name }}</h2>
+    <h3>Опис відгуку: {{ comment.comment_text }}</h3>
+    <h3>Рейтинг: {{ comment.rating }}</h3>
+{% endfor %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Продукт: {{ product.name }}</h1>
+    <h2>Опис продукту: {{ product.description }}</h2>
+    <h3>Ціна продукту: {{ product.price }}</h3>
+    {% include "comment_project/form_review.html" %}
+{% endblock %}

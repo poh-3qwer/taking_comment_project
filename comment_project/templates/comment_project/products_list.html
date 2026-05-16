@@ -8,5 +8,6 @@
                 {{ product.price }} - {{ product.description }}
             </li>
         </ul>
+        <h4><a href="{% url 'product_details' product.id %}">Детальніше про продукт</a></h4>
     {% endfor %}
 {% endblock %}
